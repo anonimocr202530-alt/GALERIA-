@@ -1,0 +1,6 @@
+{
+  "name": "Konoha Gallery",
+  "description": "Galería de fotos y videos temática de Naruto con diseño estilo Aldea de la Hoja y filtros interactivos de Jutsus ninja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
